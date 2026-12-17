@@ -443,14 +443,34 @@ footer p { font-size: .68rem; color: var(--muted); letter-spacing: .04em; }
 
   <!-- VIDEOS: tap a card to load its preview. -->
   <div id="videos">
-    <div class="vid-grid">
-      <div class="vid-wrap" data-src="https://drive.google.com/file/d/14I_7rduDMGX-Iugt9Xzxevj2gyqEkIyV/preview"><div class="vid-play">▶</div></div>
-      <div class="vid-wrap" data-src="https://drive.google.com/file/d/1KKkQ0t5lX_8rEiEojc83u-pShYI6pPLr/preview"><div class="vid-play">▶</div></div>
-      <div class="vid-wrap" data-src="https://drive.google.com/file/d/1OMFLv-n4FofgPWpHHKBSiP-qK3nkAh17/preview"><div class="vid-play">▶</div></div>
-      <div class="vid-wrap" data-src="https://drive.google.com/file/d/1TXOiS0XIsYA4kgFAdWVuVq7M8wgGN1xR/preview"><div class="vid-play">▶</div></div>
-      <div class="vid-wrap" data-src="https://drive.google.com/file/d/1jAUYbODHQWPFjb-Fzyggg73W6GrYMkFT/preview"><div class="vid-play">▶</div></div>
+  <div class="vid-grid">
+
+    <div class="vid-wrap">
+      <video controls playsinline preload="metadata">
+        <source src="3finished.mov" type="video/quicktime">
+      </video>
     </div>
+
+    <div class="vid-wrap">
+      <video controls playsinline preload="metadata">
+        <source src="edited.mov" type="video/quicktime">
+      </video>
+    </div>
+
+    <div class="vid-wrap">
+      <video controls playsinline preload="metadata">
+        <source src="1210 (1)(1).mov" type="video/quicktime">
+      </video>
+    </div>
+
   </div>
+</div>
+
+<div id="youtube" style="display:none;">
+  <div class="vid-grid">
+    <p>YouTube videos coming soon.</p>
+  </div>
+</div>
 </section>
 
 <section id="contact">
